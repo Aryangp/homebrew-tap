@@ -1,6 +1,6 @@
 cask "clippy" do
-  version "1.0"
-  sha256 "24e6924b45064b9c0fceef8dea84cf2cf80943d3bf08e6de088d8f566b71c699"
+  version "1.0.1"
+  sha256 "4b614af91241d9e09dced3573d7b4a949649a01089ec7bd5a62cadcb7819623f"
 
   url "https://github.com/Aryangp/Clippy/releases/download/v#{version}/Clippy-#{version}.zip"
   name "Clippy"
